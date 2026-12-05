@@ -119,4 +119,4 @@ _If none: write "No bug found"._
 2. _<suggestion>_
 
 ## 7. Automation
-Kuber.AI Deep Think QnA automation: _<GitHub repo link>_ – stack and run steps are in its README.
+Kuber.AI Deep Think QnA automation: https://github.com/Donniedarko45/simplifyMoney – stack and run steps are in its README.
