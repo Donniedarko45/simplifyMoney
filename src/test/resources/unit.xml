@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Offline unit checks">
+    <test name="AnswerJudge">
+        <classes>
+            <class name="com.simplifymoney.qa.tests.AnswerJudgeTest"/>
+        </classes>
+    </test>
+</suite>

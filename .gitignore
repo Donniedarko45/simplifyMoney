@@ -1,0 +1,7 @@
+target/
+test-output/
+reports/
+*.iml
+.idea/
+.vscode/
+src/test/resources/local.properties

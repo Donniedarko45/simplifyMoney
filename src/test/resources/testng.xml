@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Kuber.AI Deep Think QnA" verbose="1">
+    <listeners>
+        <listener class-name="com.simplifymoney.qa.util.FailureScreenshotListener"/>
+    </listeners>
+    <test name="Deep Think QnA">
+        <classes>
+            <class name="com.simplifymoney.qa.tests.DeepThinkQnaTest"/>
+        </classes>
+    </test>
+</suite>
